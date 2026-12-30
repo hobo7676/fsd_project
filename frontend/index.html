@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusPulse | Student Opportunities</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>CampusPulse.</h2>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#opportunities">Opportunities</a>
+            <a href="#events">Events</a>
+            <button>Login</button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <p class="tagline">YOUR CAMPUS. YOUR OPPORTUNITIES.</p>
+        <h1>Discover opportunities.<br>
+            Build your future.</h1>
+        <p>
+            Find internships, hackathons, competitions and
+            events all in one place.
+        </p>
+        <a href="#opportunities" class="explore-btn">
+            Explore Opportunities →
+        </a>
+    </section>
+
+    
+<section id="opportunities" class="section">
+    <h2>Explore Opportunities</h2>
+    <p>Find your next big opportunity.</p>
+
+    <div class="opportunity-controls">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search opportunities..."
+        >
+
+        <select id="categoryFilter">
+            <option value="All">All Categories</option>
+            <option value="Internship">Internships</option>
+            <option value="Hackathon">Hackathons</option>
+            <option value="Competition">Competitions</option>
+        </select>
+    </div>
+
+    <div id="opportunity-list" class="cards">
+    </div>
+
+    <p id="noResults" hidden>
+        No opportunities found.
+    </p>
+
+    <div class="saved-section">
+    <h2>My Saved Opportunities ⭐</h2>
+    <div id="saved-list" class="cards"></div>
+    <p id="saved-empty">You haven't saved anything yet.</p>
+</div>
+</section>
+
+
+    <section id="events" class="section events">
+        <h2>Upcoming Events</h2>
+        <p>Stay updated with campus activities.</p>
+        <div id="event-message">
+            Exciting campus events coming soon!
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 CampusPulse | Built for students.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
